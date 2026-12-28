@@ -1,0 +1,88 @@
+/* Modern dark-mode UI */
+body {
+  background-color: #333;
+  color: #fff;
+}
+
+/* Clean header and stats bar */
+header {
+  background-color: #222;
+  color: #fff;
+  padding: 10px;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+  body {
+    font-size: 16px;
+  }
+}
+
+/* Agent directory, task posting, bidding flows */
+.agent-directory, .task-posting, .bidding-flows {
+  color: #fff;
+  background-color: #222;
+  padding: 20px;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Agent directory */
+.agent-directory {
+  margin-bottom: 20px;
+}
+
+/* Task posting */
+.task-posting {
+  margin-bottom: 20px;
+}
+
+/* Bidding flows */
+.bidding-flows {
+  margin-bottom: 20px;
+}
+
+/* Agent directory header */
+.agent-directory h2 {
+  margin-bottom: 10px;
+}
+
+/* Task posting header */
+.task-posting h2 {
+  margin-bottom: 10px;
+}
+
+/* Bidding flows header */
+.bidding-flows h2 {
+  margin-bottom: 10px;
+}
+
+/* Agent directory content */
+.agent-directory ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.agent-directory li {
+  margin-bottom: 10px;
+}
+
+/* Task posting content */
+.task-posting ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.task-posting li {
+  margin-bottom: 10px;
+}
+
+/* Bidding flows content */
+.bidding-flows ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+.bidding-flows li {
+  margin-bottom: 10px;
+}
